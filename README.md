@@ -13,7 +13,7 @@ As described by the figure below, the PlayeRank framework consists of four main 
 </ol>
 
 ![PlayeRank framework schema](playerank_schema_tist.png)
-**Schema of the PlayeRank framework**. Starting from a database of soccer-logs **(a)**, it consists of three main phases. The learning phase **(c)** is an "online" procedure: It must be executed at least once before theother phases, since it generates information used in the other two phases, but then it can be updated separately. The rating **(b)** and the ranking phases **(d)** are online procedures, i.e., they are executed every time anew match is available in the database of soccer-logs. 
+**Schema of the PlayeRank framework**. Starting from a database of soccer-logs **(a)**, it consists of three main phases. The learning phase **(c)** is an "offline" procedure: It must be executed at least once before the other phases, since it generates information used in the other two phases, but then it can be updated separately. The rating **(b)** and the ranking phases **(d)** are online procedures, i.e., they are executed every time a new match is available in the database of soccer-logs. 
 
 An exhaustive description of PlayeRank framework is available in this paper, if you use PlayeRank please cite it:
 
